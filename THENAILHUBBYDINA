@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Nail Hub by Dina | Luxury Nails & Braiding in Nairobi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Great+Vibes&family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* CSS Variables */
+        :root {
+            --black: #0a0a0a;
+            --dark-grey: #151515;
+            --card-bg: #1e1e1e;
+            --gold: #d4af37;
+            --light-gold: #f5e3a2;
+            --white: #f9f9f9;
+            --text-grey: #b3b3b3;
+            --font-heading: 'Cinzel', serif;
+            --font-subheading: 'Playfair Display', serif;
+            --font-body: 'Montserrat', sans-serif;
+            --font-cursive: 'Great Vibes', cursive;
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--black);
+            color: var(--white);
+            line-height: 1.6;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* Typography */
+        h1, h2, h3 {
+            font-family: var(--font-heading);
+            color: var(--gold);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .cursive {
+            font-family: var(--font-cursive);
+            color: var(--light-gold);
+            font-size: 2.8rem;
+            text-transform: none;
+            letter-spacing: 0;
+        }
+
+        /* Navigation */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+            background-color: rgba(10, 10, 10, 0.95);
+            border-bottom: 2px solid rgba(212, 175, 55, 0.4);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-img {
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            border: 2px solid var(--gold);
+            object-fit: cover;
+        }
+
+        .brand-name {
+            font-size: 1.4rem;
+            letter-spacing: 3px;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--gold);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            /* Replace with the Promo Flyer Background image if desired */
+            background: linear-gradient(rgba(10, 10, 10, 0.75), rgba(10, 10, 10, 0.9)), url('https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=2000&auto=format&fit=crop') center/cover;
+            border-bottom: 2px solid var(--gold);
+        }
+
+        .hero h1 {
+            font-size: 4.5rem;
+            margin-bottom: 5px;
+            text-shadow: 2px 2px 15px rgba(0,0,0,0.9);
+        }
+
+        .hero h2 {
+            font-family: var(--font-subheading);
+            font-size: 1.8rem;
+            letter-spacing: 8px;
+            color: var(--white);
+            margin-bottom: 25px;
+        }
+
+        .hero .slogan {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            color: var(--light-gold);
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            margin-top: 30px;
+            padding: 15px 40px;
+            background-color: transparent;
+            color: var(--gold);
+            border: 2px solid var(--gold);
+            font-family: var(--font-body);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background-color: var(--gold);
+            color: var(--black);
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+        }
+
+        /* Section Styling */
+        section {
+            padding: 90px 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '✦';
+            display: block;
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-top: 10px;
+        }
+
+        /* Founder / About Section */
+        .about-section {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            background-color: var(--dark-grey);
+        }
+
+        .about-image {
+            flex: 1;
+            position: relative;
+        }
+
+        .about-image img {
+            width: 100%;
+            max-width: 450px;
+            border-radius: 10px;
+            border: 3px solid var(--gold);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.15);
+            display: block;
+            margin: 0 auto;
+            object-fit: cover;
+        }
+
+        .about-content {
+            flex: 1;
+        }
+
+        .about-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-transform: none;
+        }
+
+        .about-content h3 {
+            color: var(--white);
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            font-family: var(--font-body);
+            letter-spacing: 1px;
+        }
+
+        .about-content p {
+            font-size: 1.05rem;
+            margin-bottom: 20px;
+            color: var(--text-grey);
+        }
+
+        /* Services Section */
+        .services-section {
+            background-color: var(--black);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .service-card {
+            background-color: var(--card-bg);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--gold);
+        }
+
+        .service-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-bottom: 2px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .service-info {
+            padding: 30px;
+        }
+
+        .service-info h3 {
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .service-info ul {
+            list-style: none;
+            color: var(--text-grey);
+        }
+
+        .service-info ul li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .service-info ul li::before {
+            content: '✦';
+            color: var(--gold);
+            position: absolute;
+            left: 0;
+        }
+
+        /* Pricing Section */
+        .pricing-section {
+            background-color: var(--dark-grey);
+            /* Simulating the marble background */
+            background-image: radial-gradient(circle at 10% 20%, rgba(212, 175, 55, 0.05) 0%, transparent 20%), 
+                              radial-gradient(circle at 90% 80%, rgba(212, 175, 55, 0.05) 0%, transparent 20%);
+        }
+
+        .price-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 50px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .price-box {
+            background: rgba(26, 26, 26, 0.8);
+            padding: 40px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 10px;
+        }
+
+        .price-box h3 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .price-list {
+            list-style: none;
+        }
+
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+
+        .price-row .item {
+            color: var(--white);
+            font-weight: 400;
+        }
+
+        .price-row .dots {
+            flex-grow: 1;
+            border-bottom: 1px dotted rgba(255, 255, 255, 0.2);
+            margin: 0 15px;
+        }
+
+        .price-row .price {
+            color: var(--gold);
+            font-weight: 600;
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+        }
+
+        /* Footer / Contact */
+        footer {
+            background-color: var(--black);
+            padding: 60px 5% 30px;
+            text-align: center;
+            border-top: 2px solid var(--gold);
+        }
+
+        .contact-grid {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.1rem;
+            background: rgba(212, 175, 55, 0.1);
+            padding: 15px 25px;
+            border-radius: 50px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            transition: background 0.3s;
+        }
+
+        .contact-item:hover {
+            background: rgba(212, 175, 55, 0.2);
+        }
+
+        .contact-item a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-icon {
+            font-size: 1.4rem;
+        }
+
+        .copyright {
+            color: #666;
+            font-size: 0.85rem;
+            border-top: 1px solid #222;
+            padding-top: 25px;
+            margin-top: 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 900px) {
+            .about-section {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero h1 { font-size: 3rem; }
+            .hero h2 { font-size: 1.2rem; letter-spacing: 4px; }
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px;
+            }
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+            .price-container {
+                grid-template-columns: 1fr;
+            }
+            .contact-item {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo-container">
+            <!-- Replace with the LOGO image file -->
+            <img src="https://via.placeholder.com/65/d4af37/0a0a0a?text=Logo" alt="The Nail Hub Logo" class="logo-img">
+            <h1 class="brand-name">The Nail Hub</h1>
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">Meet Dina</a>
+            <a href="#services">Services</a>
+            <a href="#pricing">Price List</a>
+            <a href="#contact">Book Now</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>The Nail Hub</h1>
+        <h2>BY DINA</h2>
+        <p class="slogan">MOBILE SERVICE</p>
+        <p class="cursive">We Come To You</p>
+        <a href="https://wa.me/254116864760" target="_blank" class="btn">Book Your Appointment</a>
+    </section>
+
+    <!-- About the Founder -->
+    <section id="about" class="about-section">
+        <div class="about-image">
+            <!-- Replace with the picture of Benedina Abwao (Dina) -->
+            <img src="https://via.placeholder.com/450x550/cccccc/333333?text=Photo+of+Dina" alt="Benedina Abwao (Dina) - CEO">
+        </div>
+        <div class="about-content">
+            <h2>Meet The CEO</h2>
+            <h3>Benedina Abwao <span style="color: var(--gold);">(aka Dina)</span></h3>
+            <p>Benedina Abwao, affectionately known as Dina, is the original founder and CEO of The Nail Hub. She is a young, beautiful, energetic, and highly self-disciplined entrepreneur whose passion for beauty and excellence drives the brand forward.</p>
+            <p>Under her visionary leadership, The Nail Hub has become a premier destination for luxury beauty in Nairobi, offering both a sophisticated studio experience and a highly convenient mobile service. Dina's meticulous attention to detail ensures every client leaves feeling confident, pampered, and regal.</p>
+            <a href="https://www.instagram.com/thenailhubbydina?bqrl=MTJ5NGFoMmVibHo4" target="_blank" class="btn" style="padding: 12px 25px; font-size: 0.9rem;">Follow on Instagram</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <h2 class="section-title">Our Expertise</h2>
+        <div class="services-grid">
+            
+            <!-- Nails Service -->
+            <div class="service-card">
+                <!-- Replace with a Nail Art image -->
+                <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059e98b?q=80&w=800&auto=format&fit=crop" alt="Luxury Nails">
+                <div class="service-info">
+                    <h3>✨ Luxury Nails</h3>
+                    <ul>
+                        <li>Mobile Service (We come to you)</li>
+                        <li>Flawless, long-lasting finishes</li>
+                        <li>Gel, Acrylic, and Classic Manicures</li>
+                        <li>Premium Pedicure Treatments</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Braiding Service -->
+            <div class="service-card">
+                <!-- Replace with a Braiding image -->
+                <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?q=80&w=800&auto=format&fit=crop" alt="Expert Braiding">
+                <div class="service-info">
+                    <h3>✨ Expert Braiding</h3>
+                    <ul>
+                        <li>Protective styles for all ages</li>
+                        <li>Neat parts & long-lasting results</li>
+                        <li>Knotless, Box Braids & Cornrows</li>
+                        <li>Dedicated Kids Braiding</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section">
+        <h2 class="section-title">Price List</h2>
+        
+        <div class="price-container">
+            <!-- Nails Pricing -->
+            <div class="price-box">
+                <h3>NAILS</h3>
+                <ul class="price-list">
+                    <li class="price-row"><span class="item">Gel</span><span class="dots"></span><span class="price">300</span></li>
+                    <li class="price-row"><span class="item">Tips and Gel</span><span class="dots"></span><span class="price">500</span></li>
+                    <li class="price-row"><span class="item">Acrylic</span><span class="dots"></span><span class="price">700</span></li>
+                    <li class="price-row"><span class="item">Classic Manicure</span><span class="dots"></span><span class="price">800</span></li>
+                    <li class="price-row"><span class="item">Gel Manicure</span><span class="dots"></span><span class="price">1500</span></li>
+                    <li class="price-row"><span class="item">Classic Pedicure</span><span class="dots"></span><span class="price">1000</span></li>
+                    <li class="price-row"><span class="item">Gel Pedicure</span><span class="dots"></span><span class="price">1800</span></li>
+                    <li class="price-row"><span class="item">Stick-Ons</span><span class="dots"></span><span class="price">1000</span></li>
+                    <li class="price-row"><span class="item">Mani Plus Pedi Combo</span><span class="dots"></span><span class="price">1500</span></li>
+                </ul>
+            </div>
+
+            <!-- Braiding Pricing -->
+            <div class="price-box">
+                <h3>BRAIDING</h3>
+                <ul class="price-list">
+                    <li class="price-row"><span class="item">Cornrows</span><span class="dots"></span><span class="price">250</span></li>
+                    <li class="price-row"><span class="item">Box Braids</span><span class="dots"></span><span class="price">600</span></li>
+                    <li class="price-row"><span class="item">Loose Braids</span><span class="dots"></span><span class="price">650</span></li>
+                    <li class="price-row"><span class="item">Knotless</span><span class="dots"></span><span class="price">500</span></li>
+                    <li class="price-row"><span class="item">Twist</span><span class="dots"></span><span class="price">700</span></li>
+                    <li class="price-row"><span class="item">Kids Braiding</span><span class="dots"></span><span class="price">500</span></li>
+                    <li class="price-row"><span class="item">Braids Undo</span><span class="dots"></span><span class="price">400</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact">
+        <h2 class="cursive" style="margin-bottom: 30px;">Book Now</h2>
+        
+        <div class="contact-grid">
+            <!-- Phone -->
+            <div class="contact-item">
+                <span class="contact-icon">📞</span>
+                <a href="tel:0116864760">0116864760</a>
+            </div>
+            
+            <!-- Instagram -->
+            <div class="contact-item">
+                <span class="contact-icon">📸</span>
+                <a href="https://www.instagram.com/thenailhubbydina?bqrl=MTJ5NGFoMmVibHo4" target="_blank">@thenailhubbydina</a>
+            </div>
+            
+            <!-- Location -->
+            <div class="contact-item">
+                <span class="contact-icon">📍</span>
+                <span>Nairobi, Kenya</span>
+            </div>
+        </div>
+
+        <a href="https://wa.me/254116864760" target="_blank" class="btn">DM to Book</a>
+
+        <div class="copyright">
+            &copy; 2024 The Nail Hub by Dina. All Rights Reserved. <br>
+            Protective Styles • Neat Parts • Long Lasting
+        </div>
+    </footer>
+
+</body>
+</html>
